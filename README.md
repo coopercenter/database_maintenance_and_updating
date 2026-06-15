@@ -17,5 +17,5 @@ Click the hypertext "all small renewable energy PBR projects" to download the co
 
 <h2>Uploading Data to Azure PostgerSQL Database</h2>
 <p>Once the updated DEQ and EIA data has been uploaded to the database, it's time to prep the main VSI dataseets and join them. All necessary steps are contained in code blocks
-in solar_database_connectioion_public.ipynb. Be sure to upload to the development tables first to be sure everything runs smoothly on the development veersion of the Solar
+in solar_database_connection_public.ipynb. The shapefiles used to connect State Congressional Districts to projects are included in this repository. Be sure to upload to the development tables first to be sure everything runs smoothly on the development veersion of the Solar
 and Storage database site before copying the neew data to the public tables.</p>
